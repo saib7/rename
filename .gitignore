@@ -1,0 +1,35 @@
+# Rust/Cargo generated files
+/target/
+Cargo.lock
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Audio files (keep the Data directory structure but ignore the large MP3 files)
+/Data/*.mp3
+
+# Backup files
+*.bak
+*.orig
+*.tmp
+
+# Log files
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local

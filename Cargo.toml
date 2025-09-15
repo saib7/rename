@@ -1,0 +1,13 @@
+[package]
+name = "mp3-file-renamer"
+version = "0.1.0"
+edition = "2021"
+authors = ["Automated Script Generator"]
+description = "A utility to rename MP3 files to sequential numerical format"
+
+[[bin]]
+name = "file_renamer"
+path = "file_renamer.rs"
+
+[dependencies]
+# No external dependencies required - using only standard library
